@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="prism">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentic AI Master Roadmap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+/* ==========================================================================
+   Agentic AI Master Roadmap — Crisp White Dotted Canvas & Kinetic Motion
+   ========================================================================== */
+
+:root,
+[data-palette="prism"] {
+  --bg-page: #ffffff;
+  --grid-dot: rgba(99, 102, 241, 0.16);
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: #ffffff;
+  --border-card: #e5eaf3;
+  --border-card-hover: #c7d2fe;
+
+  /* Title & Accent */
+  --title-ink: #191538;
+  --title-box-bg: linear-gradient(125deg, #2563eb 0%, #4f46e5 45%, #7c3aed 80%, #2563eb 100%);
+  --title-box-shadow: 0 10px 26px -6px rgba(79, 70, 229, 0.38);
+  --arrow-color: #cbd5e1;
+  --flow-dot-1: #4f46e5;
+  --flow-dot-2: #f43f5e;
+
+  /* Must Do — Warm Coral Rose */
+  --must-bg: #fff1f3;
+  --must-border: #fecdd6;
+  --must-text: #881337;
+  --must-dot: #f43f5e;
+  --must-hover-bg: #ffe4e8;
+
+  /* Optional — Fresh Mint Emerald */
+  --opt-bg: #ecfdf5;
+  --opt-border: #a7f3d0;
+  --opt-text: #065f46;
+  --opt-dot: #10b981;
+  --opt-hover-bg: #d1fae5;
+
+  /* Tools / Tech — Crisp Sky Indigo */
+  --tech-bg: #eff6ff;
+  --tech-border: #bfdbfe;
+  --tech-text: #1e3a8a;
+  --tech-dot: #3b82f6;
+  --tech-hover-bg: #dbeafe;
+
+  /* Stepped Jewel-Tone Spine Cards */
+  --node-1: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+  --node-2: linear-gradient(135deg, #241b4b 0%, #3b267e 100%);
+  --node-3: linear-gradient(135deg, #172554 0%, #1e40af 100%);
+  --node-4: linear-gradient(135deg, #2e1065 0%, #4c1d95 100%);
+  --node-5: linear-gradient(135deg, #0f2942 0%, #155e75 100%);
+  --node-6: linear-gradient(135deg, #1e1b4b 0%, #3730a3 100%);
+  --node-7: linear-gradient(135deg, #3b0764 0%, #581c87 100%);
+  --node-8: linear-gradient(135deg, #132a46 0%, #1d4ed8 100%);
+  --node-9: linear-gradient(135deg, #311042 0%, #6b21a8 100%);
+  --node-10: linear-gradient(135deg, #112d32 0%, #0f766e 100%);
+  --node-11: linear-gradient(135deg, #1e1b4b 0%, #4338ca 100%);
+  --node-12: linear-gradient(135deg, #2a1245 0%, #5b21b6 100%);
+  --node-13: linear-gradient(135deg, #3f102e 0%, #831843 100%);
+}
+
+/* Palette 2: Sunset Pop (Pure white bg) */
+[data-palette="sunset"] {
+  --bg-page: #ffffff;
+  --grid-dot: rgba(234, 88, 12, 0.15);
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: #ffffff;
+  --border-card: #ece6df;
+  --border-card-hover: #fdba74;
+
+  --title-ink: #291720;
+  --title-box-bg: linear-gradient(125deg, #ea580c 0%, #e11d48 50%, #9333ea 90%, #ea580c 100%);
+  --title-box-shadow: 0 10px 26px -6px rgba(225, 29, 72, 0.34);
+  --arrow-color: #e2d5ce;
+  --flow-dot-1: #ea580c;
+  --flow-dot-2: #14b8a6;
+
+  --must-bg: #fff4ed;
+  --must-border: #fed7aa;
+  --must-text: #9a3412;
+  --must-dot: #f97316;
+  --must-hover-bg: #ffedd5;
+
+  --opt-bg: #f0fdfa;
+  --opt-border: #99f6e4;
+  --opt-text: #115e59;
+  --opt-dot: #14b8a6;
+  --opt-hover-bg: #ccfbf1;
+
+  --tech-bg: #f5f3ff;
+  --tech-border: #ddd6fe;
+  --tech-text: #4c1d95;
+  --tech-dot: #8b5cf6;
+  --tech-hover-bg: #ede9fe;
+
+  --node-1: linear-gradient(135deg, #3b1323 0%, #681834 100%);
+  --node-2: linear-gradient(135deg, #431407 0%, #7c2d12 100%);
+  --node-3: linear-gradient(135deg, #3b0764 0%, #581c87 100%);
+  --node-4: linear-gradient(135deg, #4c0519 0%, #881337 100%);
+  --node-5: linear-gradient(135deg, #271c3c 0%, #4c1d95 100%);
+  --node-6: linear-gradient(135deg, #1f243d 0%, #3730a3 100%);
+  --node-7: linear-gradient(135deg, #451a03 0%, #92400e 100%);
+  --node-8: linear-gradient(135deg, #3b1323 0%, #701a3c 100%);
+  --node-9: linear-gradient(135deg, #2e1065 0%, #6d28d9 100%);
+  --node-10: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);
+  --node-11: linear-gradient(135deg, #431407 0%, #9a3412 100%);
+  --node-12: linear-gradient(135deg, #311042 0%, #6b21a8 100%);
+  --node-13: linear-gradient(135deg, #4c0519 0%, #9f1239 100%);
+}
+
+/* Palette 3: Ocean & Botanical (Pure white bg) */
+[data-palette="ocean"] {
+  --bg-page: #ffffff;
+  --grid-dot: rgba(14, 165, 233, 0.16);
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: #ffffff;
+  --border-card: #e2e8f0;
+  --border-card-hover: #7dd3fc;
+
+  --title-ink: #0f172a;
+  --title-box-bg: linear-gradient(125deg, #0284c7 0%, #0d9488 50%, #2563eb 95%, #0284c7 100%);
+  --title-box-shadow: 0 10px 26px -6px rgba(13, 148, 136, 0.34);
+  --arrow-color: #cbd5e1;
+  --flow-dot-1: #0284c7;
+  --flow-dot-2: #10b981;
+
+  --must-bg: #fef3c7;
+  --must-border: #fde68a;
+  --must-text: #78350f;
+  --must-dot: #f59e0b;
+  --must-hover-bg: #fde68a;
+
+  --opt-bg: #dcfce7;
+  --opt-border: #bbf7d0;
+  --opt-text: #14532d;
+  --opt-dot: #22c55e;
+  --opt-hover-bg: #bbf7d0;
+
+  --tech-bg: #e0f2fe;
+  --tech-border: #bae6fd;
+  --tech-text: #0c4a6e;
+  --tech-dot: #0284c7;
+  --tech-hover-bg: #bae6fd;
+
+  --node-1: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  --node-2: linear-gradient(135deg, #082f49 0%, #0369a1 100%);
+  --node-3: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);
+  --node-4: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  --node-5: linear-gradient(135deg, #164e63 0%, #0e7490 100%);
+  --node-6: linear-gradient(135deg, #1e1b4b 0%, #3730a3 100%);
+  --node-7: linear-gradient(135deg, #064e3b 0%, #047857 100%);
+  --node-8: linear-gradient(135deg, #0c4a6e 0%, #0284c7 100%);
+  --node-9: linear-gradient(135deg, #1e293b 0%, #1d4ed8 100%);
+  --node-10: linear-gradient(135deg, #115e59 0%, #0d9488 100%);
+  --node-11: linear-gradient(135deg, #0f172a 0%, #2563eb 100%);
+  --node-12: linear-gradient(135deg, #164e63 0%, #0891b2 100%);
+  --node-13: linear-gradient(135deg, #14532d 0%, #15803d 100%);
+}
+
+/* Palette 4: Classic Poster (Pure white bg) */
+[data-palette="classic"] {
+  --bg-page: #ffffff;
+  --grid-dot: rgba(33, 85, 166, 0.14);
+  --bg-card: rgba(255, 255, 255, 0.92);
+  --bg-card-hover: #ffffff;
+  --border-card: #e5e7eb;
+  --border-card-hover: #cbd5e1;
+
+  --title-ink: #240724;
+  --title-box-bg: linear-gradient(125deg, #2155a6 0%, #2b6cb0 50%, #3b82f6 90%, #2155a6 100%);
+  --title-box-shadow: 0 8px 20px -6px rgba(33, 85, 166, 0.32);
+  --arrow-color: #cbd5e1;
+  --flow-dot-1: #2155a6;
+  --flow-dot-2: #e11d48;
+
+  --must-bg: #f8ecec;
+  --must-border: #efd7d7;
+  --must-text: #1f1722;
+  --must-dot: #e06d6d;
+  --must-hover-bg: #f3dfdf;
+
+  --opt-bg: #d9fce2;
+  --opt-border: #bbf2c9;
+  --opt-text: #122919;
+  --opt-dot: #22c55e;
+  --opt-hover-bg: #c6f7d4;
+
+  --tech-bg: #e7f6f8;
+  --tech-border: #cdeaf0;
+  --tech-text: #132830;
+  --tech-dot: #0ea5e9;
+  --tech-hover-bg: #d5eff5;
+
+  --node-1: #230622;
+  --node-2: #230622;
+  --node-3: #230622;
+  --node-4: #230622;
+  --node-5: #230622;
+  --node-6: #230622;
+  --node-7: #230622;
+  --node-8: #230622;
+  --node-9: #230622;
+  --node-10: #230622;
+  --node-11: #230622;
+  --node-12: #230622;
+  --node-13: #230622;
+}
+
+/* ==========================================================================
+   Keyframes & Motion Choreography
+   ========================================================================== */
+@keyframes dotGridDrift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 26px 26px;
+  }
+}
+
+@keyframes gradientShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes orbitBob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) scale(1.18);
+  }
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes connectorStream {
+  0% {
+    top: -4px;
+    opacity: 0;
+    transform: translateX(-50%) scale(0.6);
+  }
+  20% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+  100% {
+    top: calc(100% - 2px);
+    opacity: 0;
+    transform: translateX(-50%) scale(0.6);
+  }
+}
+
+@keyframes livePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+  }
+  65% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+}
+
+@keyframes stageEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes burstFly {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(0.2);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  background-image: radial-gradient(var(--grid-dot) 1.35px, transparent 1.35px);
+  background-size: 26px 26px;
+  animation: dotGridDrift 18s linear infinite;
+  color: #1e293b;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  padding: 28px 24px 64px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Interactive Floating Particle Canvas (Pure white underneath) */
+.dot-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ==========================================================================
+   Main Poster Container
+   ========================================================================== */
+.roadmap-wrapper {
+  max-width: 1120px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Top Interactive Toolbar
+   ========================================================================== */
+.utility-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #eef2f6;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px -8px rgba(15, 23, 42, 0.06);
+}
+
+.palette-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 4px;
+  border-radius: 999px;
+}
+
+.palette-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  padding: 0 8px 0 10px;
+}
+
+.palette-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.palette-btn:hover {
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.palette-btn.active {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.09);
+}
+
+.swatch-dots {
+  display: inline-flex;
+  gap: 2.5px;
+}
+
+.swatch-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.palette-btn:hover .swatch-dots span:nth-child(1) { transform: translateY(-2px); }
+.palette-btn:hover .swatch-dots span:nth-child(2) { transform: translateY(1.5px); }
+.palette-btn:hover .swatch-dots span:nth-child(3) { transform: translateY(-2px); }
+
+.utility-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Motion Toggle Pill */
+.motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.motion-toggle:hover {
+  background: #ffffff;
+  border-color: #cbd5e1;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  animation: livePulse 2s infinite;
+}
+
+.motion-toggle[aria-pressed="false"] .live-dot {
+  background: #94a3b8;
+  animation: none;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 10px;
+  width: 14px;
+  height: 14px;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.search-input {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 6px 12px 6px 30px;
+  font-family: inherit;
+  font-size: 12.5px;
+  color: #1e293b;
+  width: 180px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  background: #ffffff;
+  border-color: #94a3b8;
+  width: 215px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.progress-bar-mini {
+  width: 48px;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4f46e5, #10b981);
+  border-radius: 999px;
+  transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reset-btn {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.reset-btn:hover {
+  color: #ef4444;
+}
+
+/* ==========================================================================
+   Header Title & Floating Accent Dots
+   ========================================================================== */
+.poster-header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.poster-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.7vw, 3.55rem);
+  letter-spacing: -0.025em;
+  color: var(--title-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  line-height: 1.12;
+  margin-bottom: 16px;
+}
+
+.title-highlight-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.title-highlight {
+  background: var(--title-box-bg);
+  background-size: 220% 220%;
+  animation: gradientShimmer 7s ease-in-out infinite;
+  color: #ffffff;
+  padding: 4px 18px 8px;
+  border-radius: 10px;
+  box-shadow: var(--title-box-shadow);
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+
+/* Orbiting Decorative Dots Around "Agentic AI" */
+.orbit-dot {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.orbit-dot-1 {
+  width: 10px;
+  height: 10px;
+  background: var(--must-dot);
+  top: -6px;
+  left: -7px;
+  box-shadow: 0 0 10px var(--must-dot);
+  animation: orbitBob 3.2s ease-in-out infinite;
+}
+
+.orbit-dot-2 {
+  width: 8px;
+  height: 8px;
+  background: var(--opt-dot);
+  bottom: -4px;
+  right: -6px;
+  box-shadow: 0 0 10px var(--opt-dot);
+  animation: orbitBob 3.8s ease-in-out 0.9s infinite;
+}
+
+.orbit-dot-3 {
+  width: 7px;
+  height: 7px;
+  background: var(--tech-dot);
+  top: -7px;
+  right: 18px;
+  box-shadow: 0 0 8px var(--tech-dot);
+  animation: orbitBob 4.4s ease-in-out 1.6s infinite;
+}
+
+.sub-header-bar {
+  display: grid;
+  grid-template-columns: 245px 1fr;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 10px;
+}
+
+.author-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 4px 14px 4px 5px;
+  justify-self: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.author-badge:hover {
+  transform: translateY(-1.5px);
+}
+
+.author-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--title-box-bg);
+  background-size: 200% 200%;
+  animation: gradientShimmer 6s ease infinite;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.author-meta {
+  text-align: left;
+  line-height: 1.15;
+}
+
+.author-name {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.author-sub {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+/* Interactive Legend Pills */
+.legend-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 8px;
+  border: 1px solid rgba(226, 232, 240, 0.7);
+  background: rgba(255, 255, 255, 0.9);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1e293b;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.legend-item:hover {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.06);
+}
+
+.legend-item.active-filter {
+  border-color: #0f172a;
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
+}
+
+.legend-swatch {
+  width: 22px;
+  height: 15px;
+  border-radius: 4px;
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+}
+
+.legend-swatch::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.swatch-must {
+  background: var(--must-bg);
+  border: 1.5px solid var(--must-border);
+}
+.swatch-must::after { background: var(--must-dot); }
+
+.swatch-opt {
+  background: var(--opt-bg);
+  border: 1.5px solid var(--opt-border);
+}
+.swatch-opt::after { background: var(--opt-dot); }
+
+.swatch-tech {
+  background: var(--tech-bg);
+  border: 1.5px solid var(--tech-border);
+}
+.swatch-tech::after { background: var(--tech-dot); }
+
+.legend-hint {
+  font-size: 11.5px;
+  color: #94a3b8;
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+/* ==========================================================================
+   Roadmap Rows (Left Category Spine + Flowing Signal Dots + Right Topic Card)
+   ========================================================================== */
+.roadmap-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.roadmap-stage {
+  display: grid;
+  grid-template-columns: 245px 1fr;
+  gap: 22px;
+  align-items: stretch;
+  position: relative;
+  animation: stageEntrance 0.55s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.stage-1 { animation-delay: 0.02s; }
+.stage-2 { animation-delay: 0.06s; }
+.stage-3 { animation-delay: 0.10s; }
+.stage-4 { animation-delay: 0.14s; }
+.stage-5 { animation-delay: 0.18s; }
+.stage-6 { animation-delay: 0.22s; }
+.stage-7 { animation-delay: 0.26s; }
+.stage-8 { animation-delay: 0.30s; }
+.stage-9 { animation-delay: 0.34s; }
+.stage-10 { animation-delay: 0.38s; }
+.stage-11 { animation-delay: 0.42s; }
+.stage-12 { animation-delay: 0.46s; }
+.stage-13 { animation-delay: 0.50s; }
+
+.stage-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.category-node {
+  width: 100%;
+  min-height: 62px;
+  border-radius: 11px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.18);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+
+/* Subtle dotted sheen on right edge of category node */
+.category-node::after {
+  content: "";
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  bottom: 8px;
+  width: 24px;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.2px, transparent 1.2px);
+  background-size: 6px 6px;
+  pointer-events: none;
+}
+
+.roadmap-stage:hover .category-node {
+  transform: translateX(4px) translateY(-1px);
+  box-shadow: 0 10px 24px -5px rgba(15, 23, 42, 0.28);
+}
+
+.stage-1 .category-node { background: var(--node-1); }
+.stage-2 .category-node { background: var(--node-2); }
+.stage-3 .category-node { background: var(--node-3); }
+.stage-4 .category-node { background: var(--node-4); }
+.stage-5 .category-node { background: var(--node-5); }
+.stage-6 .category-node { background: var(--node-6); }
+.stage-7 .category-node { background: var(--node-7); }
+.stage-8 .category-node { background: var(--node-8); }
+.stage-9 .category-node { background: var(--node-9); }
+.stage-10 .category-node { background: var(--node-10); }
+.stage-11 .category-node { background: var(--node-11); }
+.stage-12 .category-node { background: var(--node-12); }
+.stage-13 .category-node { background: var(--node-13); }
+
+.category-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  animation: iconFloat 3.6s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.stage-even .category-icon {
+  animation-delay: 1.8s;
+}
+
+.roadmap-stage:hover .category-icon {
+  transform: scale(1.12) rotate(-6deg);
+}
+
+.category-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.category-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.22;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+/* Downward Connector with Flowing Signal Dots */
+.stage-connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  min-height: 28px;
+  padding: 2px 0;
+  position: relative;
+}
+
+.connector-line {
+  width: 2px;
+  flex-grow: 1;
+  min-height: 18px;
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--arrow-color) 0px,
+    var(--arrow-color) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+  position: relative;
+}
+
+/* Flowing glowing signal dots streaming down each stage connector */
+.connector-line::before,
+.connector-line::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 6.5px;
+  height: 6.5px;
+  border-radius: 50%;
+  background: var(--flow-dot-1);
+  box-shadow: 0 0 8px var(--flow-dot-1);
+  animation: connectorStream 2.1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.connector-line::after {
+  width: 5px;
+  height: 5px;
+  background: var(--flow-dot-2);
+  box-shadow: 0 0 7px var(--flow-dot-2);
+  animation-delay: 1.05s;
+}
+
+.stage-2 .connector-line::before { animation-delay: 0.2s; }
+.stage-3 .connector-line::before { animation-delay: 0.4s; }
+.stage-4 .connector-line::before { animation-delay: 0.6s; }
+.stage-5 .connector-line::before { animation-delay: 0.8s; }
+.stage-6 .connector-line::before { animation-delay: 1.0s; }
+.stage-7 .connector-line::before { animation-delay: 1.2s; }
+.stage-8 .connector-line::before { animation-delay: 1.4s; }
+.stage-9 .connector-line::before { animation-delay: 1.6s; }
+.stage-10 .connector-line::before { animation-delay: 1.8s; }
+.stage-11 .connector-line::before { animation-delay: 2.0s; }
+.stage-12 .connector-line::before { animation-delay: 2.2s; }
+
+.connector-head {
+  width: 0;
+  height: 0;
+  border-left: 5.5px solid transparent;
+  border-right: 5.5px solid transparent;
+  border-top: 7.5px solid var(--flow-dot-1);
+  opacity: 0.85;
+}
+
+/* Right Side Topic Card */
+.stage-right {
+  margin-bottom: 14px;
+}
+
+.roadmap-stage:last-child .stage-right {
+  margin-bottom: 0;
+}
+
+.topics-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1.5px solid var(--border-card);
+  border-radius: 12px;
+  padding: 11px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px 10px;
+  min-height: 62px;
+  position: relative;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.22s ease;
+}
+
+[data-palette="classic"] .stage-1 .topics-card {
+  background: rgba(253, 242, 242, 0.92);
+  border-color: #f5d8d8;
+}
+
+.roadmap-stage:hover .topics-card {
+  border-color: var(--border-card-hover);
+  background: var(--bg-card-hover);
+  transform: translateY(-1.5px);
+  box-shadow: 0 10px 24px -10px rgba(15, 23, 42, 0.09);
+}
+
+/* ==========================================================================
+   Topic Pills + Status Micro-Dots
+   ========================================================================== */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  cursor: pointer;
+  user-select: none;
+  border: 1.5px solid transparent;
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease, opacity 0.2s ease, background-color 0.15s ease;
+  position: relative;
+}
+
+.pill:hover {
+  transform: translateY(-2.5px) scale(1.015);
+  box-shadow: 0 5px 12px -2px rgba(15, 23, 42, 0.1);
+}
+
+.pill:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.pill-must {
+  background: var(--must-bg);
+  border-color: var(--must-border);
+  color: var(--must-text);
+}
+.pill-must:hover {
+  background: var(--must-hover-bg);
+}
+
+.pill-opt {
+  background: var(--opt-bg);
+  border-color: var(--opt-border);
+  color: var(--opt-text);
+}
+.pill-opt:hover {
+  background: var(--opt-hover-bg);
+}
+
+.pill-tech {
+  background: var(--tech-bg);
+  border-color: var(--tech-border);
+  color: var(--tech-text);
+}
+.pill-tech:hover {
+  background: var(--tech-hover-bg);
+}
+
+/* Micro Status Dots for Must-Do & Optional Pills */
+.pill-dot {
+  width: 6.5px;
+  height: 6.5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pill-must .pill-dot {
+  background: var(--must-dot);
+}
+
+.pill-opt .pill-dot {
+  background: var(--opt-dot);
+}
+
+.pill:hover .pill-dot {
+  transform: scale(1.45);
+  box-shadow: 0 0 7px currentColor;
+}
+
+/* Tech Brand / Tool Icon Inside Pill */
+.pill-icon {
+  width: 17px;
+  height: 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pill:hover .pill-icon {
+  transform: scale(1.18) rotate(-5deg);
+}
+
+.pill-icon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+/* Completed Checkmark State */
+.pill.completed {
+  box-shadow: inset 0 0 0 1.5px #10b981;
+}
+
+.pill.completed::after {
+  content: "✓";
+  display: inline-grid;
+  place-items: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #10b981;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  margin-left: 2px;
+}
+
+/* Click Confetti Burst Dots */
+.burst-dot {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  animation: burstFly 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Filtering / Dimming State */
+.pill.dimmed {
+  opacity: 0.2;
+  transform: scale(0.98);
+}
+
+.roadmap-stage.stage-dimmed {
+  opacity: 0.35;
+}
+
+/* ==========================================================================
+   Motion Paused State & Reduced Motion Accessibility
+   ========================================================================== */
+html[data-motion="paused"] body,
+html[data-motion="paused"] .title-highlight,
+html[data-motion="paused"] .orbit-dot,
+html[data-motion="paused"] .author-avatar,
+html[data-motion="paused"] .category-icon,
+html[data-motion="paused"] .connector-line::before,
+html[data-motion="paused"] .connector-line::after,
+html[data-motion="paused"] .roadmap-stage {
+  animation: none !important;
+}
+
+html[data-motion="paused"] .connector-line::before,
+html[data-motion="paused"] .connector-line::after {
+  display: none;
+}
+
+/* ==========================================================================
+   Footer Note
+   ========================================================================== */
+.poster-footer {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+@media (max-width: 820px) {
+  body {
+    padding: 18px 14px 48px;
+  }
+
+  .sub-header-bar {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .roadmap-stage {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .stage-connector {
+    display: none;
+  }
+
+  .stage-right {
+    margin-bottom: 0;
+  }
+
+  .utility-bar {
+    justify-content: center;
+  }
+}
+
+@media print {
+  .utility-bar,
+  .poster-footer,
+  .legend-hint,
+  .dot-canvas {
+    display: none !important;
+  }
+  body {
+    padding: 0;
+    background-image: none;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <canvas id="dotCanvas" class="dot-canvas" aria-hidden="true"></canvas>
+
+  <div class="roadmap-wrapper">
+    <!-- Subtle Interactive Utility Bar (White-canvas friendly) -->
+    <nav class="utility-bar" aria-label="Roadmap controls">
+      <div class="palette-switcher" role="group" aria-label="Color palette">
+        <span class="palette-label">Palette</span>
+        <button class="palette-btn active" data-set-palette="prism" type="button">
+          <span class="swatch-dots">
+            <span style="background:#4f46e5"></span>
+            <span style="background:#f43f5e"></span>
+            <span style="background:#10b981"></span>
+          </span>
+          Prism
+        </button>
+        <button class="palette-btn" data-set-palette="sunset" type="button">
+          <span class="swatch-dots">
+            <span style="background:#ea580c"></span>
+            <span style="background:#14b8a6"></span>
+            <span style="background:#8b5cf6"></span>
+          </span>
+          Sunset
+        </button>
+        <button class="palette-btn" data-set-palette="ocean" type="button">
+          <span class="swatch-dots">
+            <span style="background:#0284c7"></span>
+            <span style="background:#f59e0b"></span>
+            <span style="background:#22c55e"></span>
+          </span>
+          Oceanic
+        </button>
+        <button class="palette-btn" data-set-palette="classic" type="button">
+          <span class="swatch-dots">
+            <span style="background:#2155a6"></span>
+            <span style="background:#e29b9b"></span>
+            <span style="background:#4ade80"></span>
+          </span>
+          Classic
+        </button>
+      </div>
+
+      <div class="utility-right">
+        <button type="button" id="motionToggle" class="motion-toggle" aria-pressed="true" title="Toggle background dots &amp; motion">
+          <span class="live-dot"></span>
+          <span id="motionLabel">Motion</span>
+        </button>
+
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="topicSearch" class="search-input" placeholder="Filter topics or tools..." aria-label="Filter topics or tools" />
+        </div>
+
+        <div class="progress-pill" title="Click any topic pill to mark it mastered">
+          <span id="progressText">0 / 105</span>
+          <div class="progress-bar-mini">
+            <div class="progress-bar-fill" id="progressFill"></div>
+          </div>
+          <button type="button" id="resetProgress" class="reset-btn" hidden>Reset</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Poster Header -->
+    <header class="poster-header">
+      <h1 class="poster-title">
+        <span class="title-highlight-wrap">
+          <span class="orbit-dot orbit-dot-1" aria-hidden="true"></span>
+          <span class="orbit-dot orbit-dot-2" aria-hidden="true"></span>
+          <span class="orbit-dot orbit-dot-3" aria-hidden="true"></span>
+          <span class="title-highlight">Agentic AI</span>
+        </span>
+        <span>Master Roadmap</span>
+      </h1>
+
+      <div class="sub-header-bar">
+        <div class="author-badge">
+          <div class="author-avatar">AI</div>
+          <div class="author-meta">
+            <div class="author-name">13-Stage Curriculum</div>
+            <div class="author-sub">Interactive Edition</div>
+          </div>
+        </div>
+
+        <div class="legend-bar" role="group" aria-label="Filter by topic type">
+          <button type="button" class="legend-item" data-filter="must">
+            <span class="legend-swatch swatch-must"></span>
+            Must do
+          </button>
+          <button type="button" class="legend-item" data-filter="opt">
+            <span class="legend-swatch swatch-opt"></span>
+            Optional
+          </button>
+          <button type="button" class="legend-item" data-filter="tech">
+            <span class="legend-swatch swatch-tech"></span>
+            Tools/Tech
+          </button>
+          <span class="legend-hint">(Click legend to spotlight • Click pills to check off)</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 13-Stage Master Roadmap -->
+    <main class="roadmap-list" id="roadmapList">
+
+      <!-- 1. Programming & prompting -->
+      <section class="roadmap-stage stage-1">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="13" height="16" rx="2" stroke="#2563eb" stroke-width="2" fill="#dbeafe"/>
+                <path d="M7 9l-2 2 2 2M11 9l2 2-2 2" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="17.5" cy="17.5" r="3.5" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Programming &amp; prompting</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-tech" data-type="tech" data-icon="python">Python</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="typescript">TypeScript</span>
+            <span class="pill pill-must" data-type="must">Async Programming</span>
+            <span class="pill pill-must" data-type="must">REST APIs &amp; JSON</span>
+            <span class="pill pill-must" data-type="must">Prompt Engineering</span>
+            <span class="pill pill-must" data-type="must">Structured Outputs</span>
+            <span class="pill pill-must" data-type="must">Context Engineering</span>
+            <span class="pill pill-opt" data-type="opt">Few-Shot Prompting</span>
+            <span class="pill pill-opt" data-type="opt">Chain-of-Thought</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. LLM fundamentals -->
+      <section class="roadmap-stage stage-2">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="6" r="3" fill="#c4b5fd" stroke="#5b21b6" stroke-width="1.8"/>
+                <circle cx="6" cy="17" r="2.8" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.8"/>
+                <circle cx="12" cy="17" r="2.8" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+                <circle cx="18" cy="17" r="2.8" fill="#a7f3d0" stroke="#047857" stroke-width="1.8"/>
+                <path d="M12 9v5M12 11.5L6 14.2M12 11.5l6 2.7" stroke="#4c1d95" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="category-title">LLM fundamentals</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Tokens &amp; Context Window</span>
+            <span class="pill pill-must" data-type="must">Temperature &amp; Sampling</span>
+            <span class="pill pill-must" data-type="must">Embeddings</span>
+            <span class="pill pill-must" data-type="must">Hallucinations</span>
+            <span class="pill pill-must" data-type="must">Cost &amp; Latency</span>
+            <span class="pill pill-opt" data-type="opt">Reasoning Models</span>
+            <span class="pill pill-opt" data-type="opt">Fine-tuning vs RAG</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Models & APIs -->
+      <section class="roadmap-stage stage-3">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+                <circle cx="12" cy="12" r="3.2" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+                <path d="M12 3v5.8M20 7.5l-5.2 3M20 16.5l-5.2-3M12 21v-5.8M4 16.5l5.2-3M4 7.5l5.2 3" stroke="#2563eb" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Models &amp; APIs</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Tool / Function Calling</span>
+            <span class="pill pill-must" data-type="must">Rate Limits &amp; Retries</span>
+            <span class="pill pill-opt" data-type="opt">Streaming</span>
+            <span class="pill pill-opt" data-type="opt">Model Routing</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="openai">OpenAI</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="claude">Claude</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="gemini">Gemini</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="llama">Llama</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="mistral">Mistral</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="deepseek">DeepSeek</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="qwen">Qwen</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Agent basics -->
+      <section class="roadmap-stage stage-4">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="6" y="7" width="12" height="10" rx="3" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.8"/>
+                <circle cx="9.8" cy="12" r="1.3" fill="#5b21b6"/>
+                <circle cx="14.2" cy="12" r="1.3" fill="#5b21b6"/>
+                <path d="M12 4v3M9 4h6" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+                <path d="M9.5 14.8h5" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Agent basics</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">What is an AI Agent?</span>
+            <span class="pill pill-must" data-type="must">Agent Loop</span>
+            <span class="pill pill-must" data-type="must">ReAct Pattern</span>
+            <span class="pill pill-must" data-type="must">Workflows vs Agents</span>
+            <span class="pill pill-opt" data-type="opt">Planning &amp; Decomposition</span>
+            <span class="pill pill-opt" data-type="opt">Reflection &amp; Self-Critique</span>
+            <span class="pill pill-opt" data-type="opt">Autonomy Levels</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Tools & protocols -->
+      <section class="roadmap-stage stage-5">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M9 18h6M10 21h4" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="#fef08a" stroke="#ca8a04" stroke-width="1.8"/>
+                <circle cx="18" cy="17" r="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Tools &amp; protocols</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Tool Design &amp; Schemas</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="mcp">MCP</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="a2a">A2A Protocol</span>
+            <span class="pill pill-opt" data-type="opt">Web Search Tools</span>
+            <span class="pill pill-opt" data-type="opt">Code Execution Sandbox</span>
+            <span class="pill pill-opt" data-type="opt">Browser / Computer Use</span>
+            <span class="pill pill-opt" data-type="opt">File I/O Tools</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Agent frameworks -->
+      <section class="roadmap-stage stage-6">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="16" rx="2.5" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.8"/>
+                <line x1="3" y1="8.5" x2="21" y2="8.5" stroke="#3730a3" stroke-width="1.6"/>
+                <rect x="6" y="11" width="5" height="6" rx="1" fill="#818cf8"/>
+                <rect x="13" y="11" width="5" height="6" rx="1" fill="#34d399"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Agent frameworks</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-tech" data-type="tech" data-icon="langgraph">LangGraph</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="openai">OpenAI Agents SDK</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="claude">Claude Agent SDK</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="llamaindex">LlamaIndex</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="microsoft">Microsoft Agent Framework</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="googleadk">Google ADK</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="crewai">CrewAI</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="pydantic">Pydantic AI</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="mastra">Mastra</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Multi-agent systems -->
+      <section class="roadmap-stage stage-7">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="6" r="3" fill="#fbcfe8" stroke="#be185d" stroke-width="1.7"/>
+                <circle cx="6" cy="17" r="3" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.7"/>
+                <circle cx="18" cy="17" r="3" fill="#bbf7d0" stroke="#047857" stroke-width="1.7"/>
+                <path d="M10 8.5L7.5 14M14 8.5l2.5 5.5M9 17h6" stroke="#6b21a8" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Multi-agent systems</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Orchestrator-Worker</span>
+            <span class="pill pill-must" data-type="must">Handoffs &amp; Routing</span>
+            <span class="pill pill-must" data-type="must">Human-in-the-Loop</span>
+            <span class="pill pill-opt" data-type="opt">Supervisor Pattern</span>
+            <span class="pill pill-opt" data-type="opt">Shared State</span>
+            <span class="pill pill-opt" data-type="opt">Agent-to-Agent Messaging</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Memory -->
+      <section class="roadmap-stage stage-8">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="6" y="6" width="12" height="12" rx="2" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+                <rect x="9" y="9" width="6" height="6" rx="1" fill="#3b82f6"/>
+                <path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Memory</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Short-Term (Context)</span>
+            <span class="pill pill-must" data-type="must">Long-Term Memory</span>
+            <span class="pill pill-must" data-type="must">State Checkpointing</span>
+            <span class="pill pill-opt" data-type="opt">Episodic vs Semantic</span>
+            <span class="pill pill-opt" data-type="opt">Memory Summarization</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="mem0">Mem0</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="zep">Zep</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="letta">Letta</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Knowledge & RAG -->
+      <section class="roadmap-stage stage-9">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M9.5 4.5a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 5 15.2a3.5 3.5 0 0 0 4.5 4.3V4.5z" fill="#fbcfe8" stroke="#be185d" stroke-width="1.7"/>
+                <path d="M14.5 4.5a3.5 3.5 0 0 1 3.4 4.3 3.5 3.5 0 0 1 1.1 6.4 3.5 3.5 0 0 1-4.5 4.3V4.5z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.7"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Knowledge &amp; RAG</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">RAG Pipeline</span>
+            <span class="pill pill-must" data-type="must">Chunking Strategies</span>
+            <span class="pill pill-must" data-type="must">Hybrid Search</span>
+            <span class="pill pill-opt" data-type="opt">Reranking</span>
+            <span class="pill pill-opt" data-type="opt">Agentic RAG</span>
+            <span class="pill pill-opt" data-type="opt">GraphRAG</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="pinecone">Pinecone</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="qdrant">Qdrant</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="pgvector">pgvector</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="chroma">Chroma</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Automation -->
+      <section class="roadmap-stage stage-10">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="7.5" stroke="#0d9488" stroke-width="1.8" stroke-dasharray="3 2" fill="#ccfbf1"/>
+                <circle cx="12" cy="12" r="3.2" fill="#14b8a6" stroke="#115e59" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Automation</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-opt" data-type="opt">Event Triggers</span>
+            <span class="pill pill-opt" data-type="opt">Webhooks</span>
+            <span class="pill pill-opt" data-type="opt">Scheduled Agents</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="n8n">n8n</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="make">Make.com</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="zapier">Zapier</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Deployment -->
+      <section class="roadmap-stage stage-11">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3c3.5 2.5 5 6.5 4.5 11.5L12 17l-4.5-2.5C7 9.5 8.5 5.5 12 3z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+                <circle cx="12" cy="10" r="2" fill="#ef4444"/>
+                <path d="M9.5 17.5L12 21l2.5-3.5" fill="#fb923c" stroke="#ea580c" stroke-width="1.4"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Deployment</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Durable Execution</span>
+            <span class="pill pill-must" data-type="must">Cost Optimization</span>
+            <span class="pill pill-opt" data-type="opt">Prompt Caching</span>
+            <span class="pill pill-opt" data-type="opt">Serverless</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="fastapi">FastAPI</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="docker">Docker</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="kubernetes">Kubernetes</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="temporal">Temporal</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Evaluation & observability -->
+      <section class="roadmap-stage stage-12">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="15" height="12" rx="2" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+                <path d="M6 12l3-3 2.5 2.5L15 8" stroke="#6d28d9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="16.5" cy="16.5" r="3" fill="#fde68a" stroke="#d97706" stroke-width="1.7"/>
+                <line x1="18.8" y1="18.8" x2="21" y2="21" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Evaluation &amp; observability</h2>
+          </div>
+          <div class="stage-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <div class="connector-head"></div>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Agent Evals</span>
+            <span class="pill pill-must" data-type="must">LLM-as-Judge</span>
+            <span class="pill pill-must" data-type="must">Tracing</span>
+            <span class="pill pill-opt" data-type="opt">Trajectory Evaluation</span>
+            <span class="pill pill-opt" data-type="opt">Golden Datasets</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="langsmith">LangSmith</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="langfuse">Langfuse</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="arize">Arize Phoenix</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="otel">OpenTelemetry</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. Security & guardrails -->
+      <section class="roadmap-stage stage-13">
+        <div class="stage-left">
+          <div class="category-node">
+            <div class="category-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3l8 3.5v5.5c0 5-3.4 8.3-8 9.8-4.6-1.5-8-4.8-8-9.8V6.5L12 3z" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                <rect x="9.5" y="11" width="5" height="4.5" rx="1" fill="#d97706"/>
+                <path d="M10.5 11V9.5a1.5 1.5 0 0 1 3 0V11" stroke="#92400e" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h2 class="category-title">Security &amp; guardrails</h2>
+          </div>
+        </div>
+        <div class="stage-right">
+          <div class="topics-card">
+            <span class="pill pill-must" data-type="must">Prompt Injection Defense</span>
+            <span class="pill pill-must" data-type="must">Least-Privilege Tools</span>
+            <span class="pill pill-must" data-type="must">Output Validation</span>
+            <span class="pill pill-must" data-type="must">API Key Management</span>
+            <span class="pill pill-opt" data-type="opt">PII Redaction</span>
+            <span class="pill pill-opt" data-type="opt">Red Teaming</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="nvidia">NeMo Guardrails</span>
+            <span class="pill pill-tech" data-type="tech" data-icon="llamaguard">Llama Guard</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="poster-footer">
+      <span>Agentic AI Master Roadmap • Static HTML &amp; CSS Edition</span>
+      <span>Tip: Switch color palettes at the top or click any badge to track progress</span>
+    </footer>
+  </div>
+
+  <script>
+/* ==========================================================================
+   Agentic AI Master Roadmap — Icons, Interactive Controls, & Ambient Dots
+   ========================================================================== */
+
+const TECH_ICONS = {
+  python: `<svg viewBox="0 0 24 24" fill="none"><path d="M11.9 2C7.8 2 8.2 3.8 8.2 3.8v2.4h3.9v.8H6.5S4 6.7 4 10.8s2.2 4 2.2 4h1.3v-2s-.1-2.2 2.2-2.2h4c2.1 0 2.1-2 2.1-2V4.3S16.1 2 11.9 2z" fill="#3776AB"/><path d="M12.1 22c4.1 0 3.7-1.8 3.7-1.8v-2.4h-3.9V17h5.6s2.5.3 2.5-3.8-2.2-4-2.2-4h-1.3v2s.1 2.2-2.2 2.2h-4c-2.1 0-2.1 2-2.1 2v4.3S7.9 22 12.1 22z" fill="#F59E0B"/></svg>`,
+  typescript: `<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3.5" fill="#3178C6"/><text x="12" y="16.5" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800" font-family="sans-serif">TS</text></svg>`,
+  openai: `<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#10a37f" stroke-width="2"/><polygon points="12,6.5 16.8,9.2 16.8,14.8 12,17.5 7.2,14.8 7.2,9.2" stroke="#0f172a" stroke-width="1.6" fill="none"/></svg>`,
+  claude: `<svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4" stroke="#d97757" stroke-width="2.3" stroke-linecap="round"/></svg>`,
+  gemini: `<svg viewBox="0 0 24 24"><path d="M12 2C12.6 7.8 16.2 11.4 22 12c-5.8.6-9.4 4.2-10 10-.6-5.8-4.2-9.4-10-10 5.8-.6 9.4-4.2 10-10z" fill="#4f46e5"/></svg>`,
+  llama: `<svg viewBox="0 0 24 24" fill="none"><path d="M8 15.5c-2.5 0-4.5-1.8-4.5-4S5.5 7.5 8 7.5c2.2 0 3.5 2 4 3.5.5-1.5 1.8-3.5 4-3.5 2.5 0 4.5 1.8 4.5 4s-2 4-4.5 4c-2 0-3.3-1.6-4-3.2-.7 1.6-2 3.2-4 3.2z" stroke="#0668E1" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+  mistral: `<svg viewBox="0 0 24 24"><rect x="3" y="4" width="4" height="16" fill="#F97316"/><rect x="17" y="4" width="4" height="16" fill="#EA580C"/><rect x="7" y="8" width="4" height="5" fill="#FACC15"/><rect x="13" y="8" width="4" height="5" fill="#FACC15"/><rect x="10" y="12" width="4" height="5" fill="#EF4444"/></svg>`,
+  deepseek: `<svg viewBox="0 0 24 24" fill="none"><path d="M4 13c1.5-5 7-7 12-5 2.5 1 4 3.2 4 5.5 0 3.5-4 6.5-9 6.5-4.2 0-7-2.8-7-7z" fill="#2563EB"/><circle cx="15" cy="11.5" r="1.3" fill="#fff"/></svg>`,
+  qwen: `<svg viewBox="0 0 24 24" fill="none"><polygon points="12,3 20,8 20,16 12,21 4,16 4,8" stroke="#6366F1" stroke-width="2.2" fill="#EEF2FF"/><circle cx="12" cy="12" r="3" fill="#4F46E5"/></svg>`,
+  mcp: `<svg viewBox="0 0 24 24" fill="none"><path d="M7 8l5-4 5 4v8l-5 4-5-4V8z" stroke="#0284C7" stroke-width="2"/><path d="M7 12h10M12 4v16" stroke="#0284C7" stroke-width="1.6"/></svg>`,
+  a2a: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#1E1B4B"/><text x="12" y="15.5" text-anchor="middle" fill="#A5B4FC" font-size="9.5" font-weight="800" font-family="sans-serif">A2A</text></svg>`,
+  langgraph: `<svg viewBox="0 0 24 24" fill="none"><circle cx="6.5" cy="12" r="3" fill="#0F172A"/><circle cx="17.5" cy="7" r="3" fill="#10B981"/><circle cx="17.5" cy="17" r="3" fill="#3B82F6"/><path d="M9.2 10.8l5.5-2.6M9.2 13.2l5.5 2.6" stroke="#0F172A" stroke-width="2"/></svg>`,
+  llamaindex: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#1E1B4B"/><path d="M9 17v-6l3-3 3 3v6" fill="#F472B6"/></svg>`,
+  microsoft: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" fill="#F25022"/><rect x="13" y="3" width="8" height="8" fill="#7FBA00"/><rect x="3" y="13" width="8" height="8" fill="#00A4EF"/><rect x="13" y="13" width="8" height="8" fill="#FFB900"/></svg>`,
+  googleadk: `<svg viewBox="0 0 24 24" fill="none"><path d="M8 8l-4 4 4 4" stroke="#EA4335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 8l4 4-4 4" stroke="#4285F4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.2" fill="#34A853"/></svg>`,
+  crewai: `<svg viewBox="0 0 24 24" fill="none"><path d="M4 16l4-8 4 5 4-5 4 8H4z" fill="#EF4444"/><circle cx="8" cy="6" r="1.5" fill="#EF4444"/><circle cx="16" cy="6" r="1.5" fill="#EF4444"/></svg>`,
+  pydantic: `<svg viewBox="0 0 24 24" fill="none"><polygon points="12,3 21,9 12,21 3,9" fill="#E11D48"/><polygon points="12,6 17,9.5 12,17 7,9.5" fill="#FFE4E6"/></svg>`,
+  mastra: `<svg viewBox="0 0 24 24"><path d="M4 18V6l4.5 6L12 7l3.5 5L20 6v12h-3v-5.5l-2.5 3.5L12 12.5 9.5 16 7 12.5V18H4z" fill="#0F172A"/></svg>`,
+  mem0: `<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#7C3AED" stroke-width="2" stroke-dasharray="3 2"/><circle cx="12" cy="12" r="4" fill="#7C3AED"/></svg>`,
+  zep: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#065F46"/><text x="12" y="15" text-anchor="middle" fill="#A7F3D0" font-size="8" font-weight="800" font-family="sans-serif">ZEP</text></svg>`,
+  letta: `<svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="#0F172A" stroke-width="2.2"/><rect x="8.5" y="8.5" width="7" height="7" rx="1" fill="#0F172A"/></svg>`,
+  pinecone: `<svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12.5" rx="6" ry="8" fill="#1E293B"/><path d="M8 9l8 6M16 9l-8 6M7 13h10" stroke="#94A3B8" stroke-width="1.4"/></svg>`,
+  qdrant: `<svg viewBox="0 0 24 24" fill="none"><polygon points="12,2.5 20.5,7.5 20.5,16.5 12,21.5 3.5,16.5 3.5,7.5" fill="#DC2626"/><polygon points="12,7 16.5,9.6 16.5,14.4 12,17 7.5,14.4 7.5,9.6" fill="#FEE2E2"/></svg>`,
+  pgvector: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#336791"/><text x="12" y="15.5" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800" font-family="sans-serif">pg</text></svg>`,
+  chroma: `<svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.5" fill="#F59E0B"/><circle cx="15" cy="12" r="5.5" fill="#3B82F6" fill-opacity="0.85"/><circle cx="12" cy="9" r="4.5" fill="#EF4444" fill-opacity="0.8"/></svg>`,
+  n8n: `<svg viewBox="0 0 24 24" fill="none"><circle cx="5.5" cy="12" r="2.5" fill="#EA4B71"/><circle cx="12" cy="8" r="2.5" fill="#EA4B71"/><circle cx="18.5" cy="12" r="2.5" fill="#EA4B71"/><circle cx="12" cy="16" r="2.5" fill="#EA4B71"/><path d="M7.5 11l3-2M13.8 9l3 2M7.5 13l3 2" stroke="#EA4B71" stroke-width="1.8"/></svg>`,
+  make: `<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="#6D28D9"/><path d="M7 16V8l2.5 4.5L12 8v8M15.5 8v8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`,
+  zapier: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#FF4F00"/><path d="M12 6v12M6 12h12M7.8 7.8l8.4 8.4M16.2 7.8l-8.4 8.4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`,
+  fastapi: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#059669"/><polygon points="13,5.5 7.5,13 12,13 11,18.5 16.5,11 12,11" fill="#fff"/></svg>`,
+  docker: `<svg viewBox="0 0 24 24"><path d="M3 13h15c1.5 0 2.8-.8 3.5-2-.9-.4-2-.3-2.6.3-.3-1.2-1.3-2-2.4-2.2-.5.8-.6 1.8-.2 2.6H3v1.3z" fill="#0284C7"/><path d="M3 13c.4 4.2 3.6 6.5 8.2 6.5 5 0 8.5-2.6 9.6-6.5H3z" fill="#0EA5E9"/><rect x="5" y="9.5" width="2.5" height="2.5" fill="#0284C7"/><rect x="8.2" y="9.5" width="2.5" height="2.5" fill="#0284C7"/><rect x="11.4" y="9.5" width="2.5" height="2.5" fill="#0284C7"/><rect x="8.2" y="6.4" width="2.5" height="2.5" fill="#0284C7"/></svg>`,
+  kubernetes: `<svg viewBox="0 0 24 24"><polygon points="12,2.5 20,7 20,17 12,21.5 4,17 4,7" fill="#326CE5"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="#fff" stroke-width="1.7"/><path d="M12 5.5v3M12 15.5v3M6.5 9l2.5 1.5M15 13.5l2.5 1.5M17.5 9L15 10.5M9 13.5L6.5 15" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>`,
+  temporal: `<svg viewBox="0 0 24 24" fill="none"><rect x="5" y="5" width="9" height="9" rx="2" stroke="#0F172A" stroke-width="2"/><rect x="10" y="10" width="9" height="9" rx="2" stroke="#4F46E5" stroke-width="2"/></svg>`,
+  langsmith: `<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4" fill="#0F172A"/><circle cx="9" cy="12" r="2.2" fill="#34D399"/><path d="M13 10l4 4M17 10l-4 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+  langfuse: `<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="#1E1B4B"/><path d="M7 14c2-5 8-5 10 0" stroke="#F43F5E" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="15" r="2" fill="#38BDF8"/></svg>`,
+  arize: `<svg viewBox="0 0 24 24" fill="none"><path d="M12 4l8 15H4L12 4z" fill="#7C3AED"/><path d="M12 9l4.5 8h-9L12 9z" fill="#DDD6FE"/></svg>`,
+  otel: `<svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="15" r="4" fill="#F59E0B"/><path d="M12 12l6-6" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"/><circle cx="18" cy="6" r="2.2" fill="#2563EB"/></svg>`,
+  nvidia: `<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="#76B900"/><path d="M7 12c2-3 6-3 9 0-3 3-7 3-9 0z" fill="#fff"/><circle cx="11.5" cy="12" r="1.4" fill="#76B900"/></svg>`,
+  llamaguard: `<svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5.5c0 4.5-3 7.8-7 9.5-4-1.7-7-5-7-9.5V6l7-3z" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/><circle cx="10" cy="11" r="1.1" fill="#1E3A8A"/><circle cx="14" cy="11" r="1.1" fill="#1E3A8A"/></svg>`
+};
+
+const PALETTE_PARTICLE_COLORS = {
+  prism: ["#4f46e5", "#f43f5e", "#10b981", "#3b82f6", "#8b5cf6"],
+  sunset: ["#ea580c", "#e11d48", "#14b8a6", "#8b5cf6", "#f59e0b"],
+  ocean: ["#0284c7", "#0d9488", "#22c55e", "#f59e0b", "#3b82f6"],
+  classic: ["#2155a6", "#e06d6d", "#22c55e", "#0ea5e9", "#6366f1"]
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const htmlEl = document.documentElement;
+  const pills = Array.from(document.querySelectorAll(".pill"));
+  const stages = Array.from(document.querySelectorAll(".roadmap-stage"));
+  const paletteBtns = Array.from(document.querySelectorAll("[data-set-palette]"));
+  const filterBtns = Array.from(document.querySelectorAll("[data-filter]"));
+  const searchInput = document.getElementById("topicSearch");
+  const progressText = document.getElementById("progressText");
+  const progressFill = document.getElementById("progressFill");
+  const resetBtn = document.getElementById("resetProgress");
+  const motionToggle = document.getElementById("motionToggle");
+  const motionLabel = document.getElementById("motionLabel");
+  const canvas = document.getElementById("dotCanvas");
+
+  const STORAGE_COMPLETED = "agentic_roadmap_completed_v1";
+  const STORAGE_PALETTE = "agentic_roadmap_palette_v1";
+  const STORAGE_MOTION = "agentic_roadmap_motion_v1";
+
+  let currentPalette = "prism";
+  let motionEnabled = true;
+  let width = 0;
+  let height = 0;
+  let particles = [];
+
+  // Mark alternate stages for staggered icon bobbing
+  stages.forEach((stage, i) => {
+    if (i % 2 === 1) stage.classList.add("stage-even");
+  });
+
+  // 1. Hydrate inline brand SVG icons (Tech) & status micro-dots (Must / Optional)
+  pills.forEach((pill, index) => {
+    pill.dataset.pillId = `pill-${index}-${pill.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+    const iconKey = pill.dataset.icon;
+    if (iconKey && TECH_ICONS[iconKey]) {
+      const iconSpan = document.createElement("span");
+      iconSpan.className = "pill-icon";
+      iconSpan.setAttribute("aria-hidden", "true");
+      iconSpan.innerHTML = TECH_ICONS[iconKey];
+      pill.prepend(iconSpan);
+    } else if (pill.dataset.type === "must" || pill.dataset.type === "opt") {
+      const dotSpan = document.createElement("span");
+      dotSpan.className = "pill-dot";
+      dotSpan.setAttribute("aria-hidden", "true");
+      pill.prepend(dotSpan);
+    }
+  });
+
+  // 2. Restore saved palette
+  const savedPalette = localStorage.getItem(STORAGE_PALETTE);
+  if (savedPalette && PALETTE_PARTICLE_COLORS[savedPalette]) {
+    setPalette(savedPalette);
+  }
+
+  function setPalette(name) {
+    currentPalette = name;
+    htmlEl.setAttribute("data-palette", name);
+    paletteBtns.forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.setPalette === name);
+    });
+    recolorParticles();
+    try {
+      localStorage.setItem(STORAGE_PALETTE, name);
+    } catch (_) {}
+  }
+
+  paletteBtns.forEach((btn) => {
+    btn.addEventListener("click", () => setPalette(btn.dataset.setPalette));
+  });
+
+  // 3. Motion Toggle Control
+  const savedMotion = localStorage.getItem(STORAGE_MOTION);
+  if (savedMotion === "paused") {
+    setMotion(false);
+  }
+
+  function setMotion(enabled) {
+    motionEnabled = enabled;
+    htmlEl.setAttribute("data-motion", enabled ? "active" : "paused");
+    if (motionToggle) {
+      motionToggle.setAttribute("aria-pressed", String(enabled));
+    }
+    if (motionLabel) {
+      motionLabel.textContent = enabled ? "Motion" : "Paused";
+    }
+    try {
+      localStorage.setItem(STORAGE_MOTION, enabled ? "active" : "paused");
+    } catch (_) {}
+  }
+
+  if (motionToggle) {
+    motionToggle.addEventListener("click", () => setMotion(!motionEnabled));
+  }
+
+  // 4. Completion Tracking + Radial Dot Burst on Complete
+  let completedSet = new Set();
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORAGE_COMPLETED) || "[]");
+    if (Array.isArray(raw)) completedSet = new Set(raw);
+  } catch (_) {}
+
+  function spawnClickBurst(x, y) {
+    if (!motionEnabled) return;
+    const colors = PALETTE_PARTICLE_COLORS[currentPalette] || PALETTE_PARTICLE_COLORS.prism;
+    const count = 9;
+    for (let i = 0; i < count; i++) {
+      const dot = document.createElement("span");
+      dot.className = "burst-dot";
+      const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.35;
+      const dist = 24 + Math.random() * 22;
+      dot.style.left = `${x}px`;
+      dot.style.top = `${y}px`;
+      dot.style.background = colors[i % colors.length];
+      dot.style.setProperty("--dx", `${Math.cos(angle) * dist}px`);
+      dot.style.setProperty("--dy", `${Math.sin(angle) * dist}px`);
+      document.body.appendChild(dot);
+      setTimeout(() => dot.remove(), 580);
+    }
+  }
+
+  function syncProgressUI() {
+    const total = pills.length;
+    let doneCount = 0;
+    pills.forEach((pill) => {
+      const isDone = completedSet.has(pill.dataset.pillId);
+      pill.classList.toggle("completed", isDone);
+      if (isDone) doneCount++;
+    });
+    const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+    progressText.textContent = `${doneCount} / ${total}`;
+    progressFill.style.width = `${pct}%`;
+    resetBtn.hidden = doneCount === 0;
+  }
+
+  pills.forEach((pill) => {
+    pill.addEventListener("click", (e) => {
+      const id = pill.dataset.pillId;
+      if (completedSet.has(id)) {
+        completedSet.delete(id);
+      } else {
+        completedSet.add(id);
+        spawnClickBurst(e.clientX, e.clientY);
+      }
+      try {
+        localStorage.setItem(STORAGE_COMPLETED, JSON.stringify([...completedSet]));
+      } catch (_) {}
+      syncProgressUI();
+    });
+  });
+
+  resetBtn.addEventListener("click", () => {
+    completedSet.clear();
+    try {
+      localStorage.removeItem(STORAGE_COMPLETED);
+    } catch (_) {}
+    syncProgressUI();
+  });
+
+  syncProgressUI();
+
+  // 5. Legend Spotlight Filter + Search Filter
+  let activeTypeFilter = null;
+  let searchQuery = "";
+
+  function applyFilters() {
+    stages.forEach((stage) => {
+      const stageTitle = stage.querySelector(".category-title")?.textContent.toLowerCase() || "";
+      const stagePills = Array.from(stage.querySelectorAll(".pill"));
+      let visibleInStage = 0;
+
+      stagePills.forEach((pill) => {
+        const matchesType = !activeTypeFilter || pill.dataset.type === activeTypeFilter;
+        const text = pill.textContent.toLowerCase();
+        const matchesSearch = !searchQuery || text.includes(searchQuery) || stageTitle.includes(searchQuery);
+        const visible = matchesType && matchesSearch;
+        pill.classList.toggle("dimmed", !visible);
+        if (visible) visibleInStage++;
+      });
+
+      stage.classList.toggle("stage-dimmed", visibleInStage === 0);
+    });
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetType = btn.dataset.filter;
+      activeTypeFilter = activeTypeFilter === targetType ? null : targetType;
+      filterBtns.forEach((b) => b.classList.toggle("active-filter", b.dataset.filter === activeTypeFilter));
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener("input", (e) => {
+    searchQuery = e.target.value.trim().toLowerCase();
+    applyFilters();
+  });
+
+  // ==========================================================================
+  // 6. Ambient Floating Agentic Dots Canvas (On Crisp White Background)
+  // ==========================================================================
+  const ctx = canvas ? canvas.getContext("2d") : null;
+  const mouse = { x: -9999, y: -9999 };
+
+  function initParticles() {
+    if (!canvas || !ctx) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = width * dpr;
+    canvas.height = height * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const count = Math.min(Math.max(Math.floor((width * height) / 18000), 38), 75);
+    const colors = PALETTE_PARTICLE_COLORS[currentPalette] || PALETTE_PARTICLE_COLORS.prism;
+
+    particles = Array.from({ length: count }, (_, idx) => ({
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: (Math.random() - 0.5) * 0.55,
+      vy: (Math.random() - 0.5) * 0.55,
+      r: 2 + Math.random() * 2.8,
+      colorIndex: idx % colors.length,
+      color: colors[idx % colors.length],
+      phase: Math.random() * Math.PI * 2
+    }));
+  }
+
+  function recolorParticles() {
+    const colors = PALETTE_PARTICLE_COLORS[currentPalette] || PALETTE_PARTICLE_COLORS.prism;
+    particles.forEach((p) => {
+      p.color = colors[p.colorIndex % colors.length];
+    });
+  }
+
+  window.addEventListener("resize", initParticles);
+  window.addEventListener("mousemove", (e) => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+  });
+  window.addEventListener("mouseleave", () => {
+    mouse.x = -9999;
+    mouse.y = -9999;
+  });
+
+  initParticles();
+
+  function renderDots(time) {
+    if (ctx) {
+      ctx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+
+        if (motionEnabled) {
+          p.x += p.vx;
+          p.y += p.vy;
+
+          // Gentle wrap-around at viewport edges
+          if (p.x < -12) p.x = width + 12;
+          if (p.x > width + 12) p.x = -12;
+          if (p.y < -12) p.y = height + 12;
+          if (p.y > height + 12) p.y = -12;
+
+          // Subtle interactive cursor attraction/swirl
+          const dxm = mouse.x - p.x;
+          const dym = mouse.y - p.y;
+          const distM = Math.hypot(dxm, dym);
+          if (distM < 135 && distM > 1) {
+            p.x -= (dxm / distM) * 0.45;
+            p.y -= (dym / distM) * 0.45;
+          }
+        }
+
+        // Faint gossamer agentic links between nearby floating dots
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j];
+          const dx = p.x - q.x;
+          const dy = p.y - q.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 115) {
+            const alpha = (1 - dist / 115) * 0.14;
+            ctx.strokeStyle = p.color;
+            ctx.globalAlpha = alpha;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(q.x, q.y);
+            ctx.stroke();
+          }
+        }
+
+        // Draw crisp glowing dot
+        const pulse = motionEnabled ? 0.85 + 0.22 * Math.sin(time * 0.0025 + p.phase) : 1;
+        ctx.globalAlpha = 0.42;
+        ctx.fillStyle = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r * pulse, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      ctx.globalAlpha = 1;
+    }
+
+    requestAnimationFrame(renderDots);
+  }
+
+  requestAnimationFrame(renderDots);
+});
+
+  </script>
+</body>
+</html>
